@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic TV v1.0.0 — Download APK for Android TV &amp; Mobile</title>
+  <meta
+    name="description"
+    content="Download Classic TV v1.0.0 APK for Android TV, Google TV, and Android phones. Fast D-pad remote channel surfing, virtual numpad, EPG banner, favourites, quality &amp; audio track selector."
+  />
+  <meta name="theme-color" content="#090C12" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Classic TV Home">
+        <img src="assets/logo.svg" alt="Classic TV logo" width="36" height="36" />
+        <span>Classic TV</span>
+        <span class="version-pill">v1.0.0</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#install">Install Guide</a>
+        <a href="#verify">Verify APK</a>
+        <a class="nav-cta" href="downloads/ClassicTV.apk" download="ClassicTV-v1.0.0.apk">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Android TV &amp; Mobile Release • Direct APK</span>
+          </div>
+          <h1>Classic TV Surfing, Built for Android TV &amp; Phones.</h1>
+          <p class="lead">
+            Type any channel number straight from your TV remote or on-screen numpad,
+            flip channels with D-pad Up/Down, track Now &amp; Next shows on a clean translucent HUD,
+            and lock in your favourite channels &amp; audio language.
+          </p>
+
+          <div class="cta-row">
+            <a
+              id="primaryDownloadBtn"
+              class="btn btn-primary"
+              href="downloads/ClassicTV.apk"
+              download="ClassicTV-v1.0.0.apk"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Classic TV APK</span>
+              <span class="btn-meta">v1.0.0 • 6.06 MB</span>
+            </a>
+
+            <a class="btn btn-secondary" href="#install">
+              <span>Install Guide</span>
+            </a>
+          </div>
+
+          <p class="direct-link-note">
+            Direct file: <code>ClassicTV-v1.0.0.apk</code> • Android 6.0+ (TV &amp; Mobile) • Signed v1/v2/v3 APK
+          </p>
+        </div>
+
+        <!-- Interactive Classic TV HUD Preview -->
+        <div class="preview-shell" aria-label="Interactive Classic TV interface preview">
+          <div class="preview-header">
+            <div class="preview-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="preview-label">Interactive App Preview — Try the Numpad</span>
+            <button id="previewModeBtn" class="mode-chip" type="button">Mode: TV Remote</button>
+          </div>
+
+          <div class="tv-screen" id="tvScreen">
+            <div class="tv-video-backdrop">
+              <div class="tv-hud-top">
+                <span class="hud-pill">MENU</span>
+                <span class="hud-pill hud-pill-accent">123 SEARCH</span>
+              </div>
+
+              <div class="tv-center-watermark">
+                <span class="ch-tag" id="demoChTag">CH 1</span>
+                <strong id="demoChName">Channel 1</strong>
+                <span class="ch-cat" id="demoChCat">Live TV Stream</span>
+              </div>
+
+              <div class="tv-epg-banner">
+                <div class="epg-left">
+                  <span class="epg-num" id="demoEpgNum">1</span>
+                </div>
+                <div class="epg-mid">
+                  <div class="epg-title-row">
+                    <strong id="demoBannerName">Channel 1</strong>
+                    <span class="epg-live-badge">LIVE</span>
+                  </div>
+                  <div class="epg-show" id="demoShowNow">Now: Current Program • 16:00 – 16:30</div>
+                  <div class="epg-next" id="demoShowNext">Next: Upcoming Program • 16:30</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-numpad" aria-label="Interactive preview numpad">
+              <div class="mini-numpad-readout" id="demoDigits">_</div>
+              <div class="mini-numpad-hint" id="demoHint">Click digits to surf</div>
+              <div class="mini-grid">
+                <button type="button" data-digit="1">1</button>
+                <button type="button" data-digit="2">2</button>
+                <button type="button" data-digit="3">3</button>
+                <button type="button" data-digit="4">4</button>
+                <button type="button" data-digit="5">5</button>
+                <button type="button" data-digit="6">6</button>
+                <button type="button" data-digit="7">7</button>
+                <button type="button" data-digit="8">8</button>
+                <button type="button" data-digit="9">9</button>
+                <button type="button" data-action="prev" title="Previous Channel">◀</button>
+                <button type="button" data-digit="0">0</button>
+                <button type="button" data-action="next" title="Next Channel">▶</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Specs Strip -->
+    <section class="specs-bar" aria-label="Release specifications">
+      <div class="container specs-grid">
+        <div class="spec-item">
+          <span class="spec-label">Version</span>
+          <strong class="spec-value">v1.0.0 (Build 1)</strong>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">File Size</span>
+          <strong class="spec-value">6.06 MB (6,352,391 B)</strong>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Compatibility</span>
+          <strong class="spec-value">Android 6.0 – 15 (TV &amp; Phone)</strong>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Platform</span>
+          <strong class="spec-value">Android TV &amp; Mobile</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Designed for Instant Zapping &amp; Clean Playback</h2>
+          <p>Built from the ground up with Media3 ExoPlayer, Leanback TV navigation, and responsive mobile landscape ergonomics.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">123</div>
+            <h3>Direct Remote &amp; Virtual Numpad</h3>
+            <p>Press channel digits directly on your TV remote or tap the compact on-screen numpad. Up to 4 digits with instant auto-tune and idle auto-close.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">DPAD</div>
+            <h3>Zero-Clutter Remote Controls</h3>
+            <p>Up/Down switches channels, Left opens the slide-out drawer, Right opens the numpad, single-click OK shows info, and double-click OK opens stream settings.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">EPG</div>
+            <h3>Translucent Banner &amp; Show Timing</h3>
+            <p>Clean glass overlay displays channel number, Now Playing show, start/end times, and the upcoming program without blocking the video.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">HD</div>
+            <h3>Quality, Audio &amp; Aspect Controls</h3>
+            <p>Pick your preferred resolution, saved per-channel audio language, and Fit, Fill, or Zoom aspect ratio right inside the persistent menu.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">★</div>
+            <h3>Organized Categories &amp; Favourites</h3>
+            <p>Browse channels by category and language, and star your favourites to zap strictly within your personal list.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h3>Mobile Landscape &amp; Gestures</h3>
+            <p>Launches in full-screen landscape with hidden 3-button nav bars, vertical swipe gestures for brightness/volume, screen lock, and prev/next buttons.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Guide -->
+    <section id="install" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>How to Install Classic TV</h2>
+          <p>Choose your device below for quick sideloading steps.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Device installation tabs">
+          <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-tv" id="tab-tv" type="button">
+            Android TV / Google TV
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-phone" id="tab-phone" type="button">
+            Android Phone / Tablet
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-adb" id="tab-adb" type="button">
+            ADB (PC Command)
+          </button>
+        </div>
+
+        <div class="tab-panel active" role="tabpanel" id="panel-tv" aria-labelledby="tab-tv">
+          <ol class="steps-list">
+            <li>
+              <strong>Get the APK onto your TV</strong>
+              <span>Open this page in your TV browser (or Downloader app) and click <strong>Download Classic TV APK</strong>, or download on your phone and transfer via <em>Send Files to TV</em>.</span>
+            </li>
+            <li>
+              <strong>Allow Unknown Apps once</strong>
+              <span>When prompted, open <em>Settings → Security &amp; Restrictions → Install unknown apps</em> and enable it for your browser or file manager.</span>
+            </li>
+            <li>
+              <strong>Install &amp; Launch</strong>
+              <span>Select <code>ClassicTV-v1.0.0.apk</code>, choose <strong>Install</strong>, then open <strong>Classic TV</strong> from your Android TV Apps row.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-phone" aria-labelledby="tab-phone" hidden>
+          <ol class="steps-list">
+            <li>
+              <strong>Download the APK</strong>
+              <span>Tap <strong>Download Classic TV APK</strong> above to save <code>ClassicTV-v1.0.0.apk</code> (6.06 MB) to your device.</span>
+            </li>
+            <li>
+              <strong>Confirm Unknown Apps permission</strong>
+              <span>Tap the downloaded file in your browser or Files app. If Android asks, toggle <em>Allow from this source</em> for your browser.</span>
+            </li>
+            <li>
+              <strong>Install &amp; Enjoy</strong>
+              <span>Tap <strong>Install</strong> and open <strong>Classic TV</strong>. The app opens directly in full-screen landscape playback.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-adb" aria-labelledby="tab-adb" hidden>
+          <p class="adb-intro">With USB or Wireless ADB connected to your TV or phone, run:</p>
+          <div class="code-box">
+            <code id="adbCmd">adb install -r ClassicTV-v1.0.0.apk</code>
+            <button class="copy-btn" type="button" data-copy-target="adbCmd">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verify APK -->
+    <section id="verify" class="section">
+      <div class="container">
+        <div class="verify-card">
+          <div class="verify-info">
+            <h2>Verify APK Integrity</h2>
+            <p>
+              Verify your downloaded <code>ClassicTV-v1.0.0.apk</code> against the official SHA-256 checksum
+              and release signing certificate before installing.
+            </p>
+            <div class="checksum-row">
+              <span class="checksum-label">SHA-256</span>
+              <code id="sha256Text" class="checksum-val">68bc2a8f23c37f549b96b8af65d6bf996e86382a1655e27f2db5da05a90b1a34</code>
+              <button class="copy-btn" type="button" data-copy-target="sha256Text">Copy SHA-256</button>
+            </div>
+            <div class="cert-meta">
+              <span>Signature: <code>Signed Release Build</code></span>
+              <span>Schemes: <code>APK v1, v2, v3</code></span>
+            </div>
+          </div>
+
+          <div class="verify-action">
+            <a class="btn btn-primary" href="downloads/ClassicTV.apk" download="ClassicTV-v1.0.0.apk">
+              Download ClassicTV-v1.0.0.apk
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="24" height="24" />
+        <span>Classic TV v1.0.0 • Android TV &amp; Mobile</span>
+      </div>
+      <p class="footer-note">
+        Hosted on GitHub Pages • File: <code>downloads/ClassicTV.apk</code>
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
