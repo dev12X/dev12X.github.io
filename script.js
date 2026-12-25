@@ -159,7 +159,7 @@
   const dlBtn = document.getElementById("primaryDownloadBtn");
   if (dlBtn) {
     dlBtn.addEventListener("click", () => {
-      showToast("Starting download: ClassicTV-v1.0.3.apk");
+      showToast("Starting download: ClassicTV-v1.0.4.apk");
     });
   }
 })();
