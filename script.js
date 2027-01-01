@@ -159,7 +159,16 @@
   const dlBtn = document.getElementById("primaryDownloadBtn");
   if (dlBtn) {
     dlBtn.addEventListener("click", () => {
-      showToast("Starting download: ClassicTV-v1.0.8.apk");
+      showToast("Starting download: ClassicTV-v1.0.9.apk");
     });
   }
+
+  ["playlistFileBtn", "secondaryPlaylistBtn"].forEach((id) => {
+    const btn = document.getElementById(id);
+    if (btn) {
+      btn.addEventListener("click", () => {
+        showToast("Starting download: ClassicTV-Playlist.ctvp");
+      });
+    }
+  });
 })();
